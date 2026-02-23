@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Rattler AI Tool Directory — A curated directory of 200+ AI tools categorized by type: Chatbots, Image Generators, Video AI, Music, Productivity, Programming, and Research.">
+    <meta name="keywords" content="AI tools, chatbots, image generators, video AI, music AI, productivity, programming AI, research AI">
+    <meta name="author" content="MR. Rattler">
+
+    <meta property="og:title" content="Rattler AI Tool Directory">
+    <meta property="og:description" content="Discover 200+ AI tools for chat, images, video, music, productivity, programming, and research — all in one place.">
+    <meta property="og:image" content="https://yourdomain.com/og-preview.png">
+    <meta property="og:url" content="https://yourdomain.com/index.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://www.google.com https://*.google.com https://*.gstatic.com data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com;">
+    <title>Rattler AI Tool Directory</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-text">RATTLER<span>AI</span></div>
+            <button id="close-sidebar" class="mobile-only">&times;</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#top" class="cat-filter active">🌐 Top</a>
+            <a href="#chat" class="cat-filter">💬 Chat Bots</a>
+            <a href="#image" class="cat-filter">🎨 Image Gen</a>
+            <a href="#video" class="cat-filter">🎬 Video AI</a>
+            <a href="#music" class="cat-filter">🎵 Music AI</a>
+            <a href="#productivity" class="cat-filter">⚡ Productivity</a>
+            <a href="#programming" class="cat-filter">💻 Programming</a>
+            <a href="#research" class="cat-filter">🔬 Research</a>
+            <hr>
+            <button class="cat-filter" id="view-favorites">⭐ My Favorites</button>
+        </nav>
+    </aside>
+
+    <div class="content-wrapper">
+        
+        <header>
+            <div class="header-left">
+                <button id="menu-toggle" class="mobile-only" aria-label="Open Menu">☰</button>
+                <h1>Rattler AI Directory</h1>
+            </div>
+
+            <div class="header-right">
+                <div class="stats-container">
+                    <span id="total-count" aria-live="polite">0</span> Tools
+                </div>
+                <button id="theme-toggle" title="Toggle Light/Dark">
+                    <span class="theme-icon">☀️</span>
+                </button>
+            </div>
+        </header>
+
+        <section class="toolbar">
+            <div class="search-box" role="search">
+                <input type="text" id="toolSearch" placeholder="🔍 Search among AI tools..." autocomplete="off">
+            </div>
+
+            <div class="control-group">
+                <select id="sort-select">
+                    <option value="default">Default Order</option>
+                    <option value="az">Alphabetical (A-Z)</option>
+                    <option value="za">Alphabetical (Z-A)</option>
+                </select>
+                <button id="random-tool" class="btn-secondary">🎲 Surprise Me</button>
+                <button id="suggest-tool" class="btn-primary">➕ Suggest Tool</button>
+            </div>
+        </section>
+
+        <div class="action-bar">
+            <button id="export-list" class="minimal-btn">⬇ Export CSV</button>
+            <button id="share-list" class="minimal-btn">🔗 Share Page</button>
+        </div>
+
+        <main id="top" aria-label="AI Tools Directory">
+
+            <div class="category" id="chat">
+                <div class="category-header">
+                    <h2>💬 Top Chat Bots AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT (OpenAI)</a></li>
+                    <li><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Google Gemini</a></li>
+                    <li><a href="https://grok.com/" target="_blank" rel="noopener noreferrer">Grok AI</a></li>
+                    <li><a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Perplexity AI</a></li>
+                    <li><a href="https://www.kimi.com/" target="_blank" rel="noopener noreferrer">Kimi AI</a></li>
+                    <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude AI (Anthropic)</a></li>
+                    <li><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a></li>
+                    <li><a href="https://www.deepseek.com/" target="_blank" rel="noopener noreferrer">DeepSeek AI</a></li>
+                    <li><a href="https://chat.mistral.ai/chat" target="_blank" rel="noopener noreferrer">Mistral AI</a></li>
+                    <li><a href="https://chai.ml" target="_blank" rel="noopener noreferrer">Chai AI</a></li>
+                    <li><a href="https://chat.qwen.ai/" target="_blank" rel="noopener noreferrer">Qwen AI</a></li>
+                    <li><a href="https://huggingface.co/chat" target="_blank" rel="noopener noreferrer">HuggingChat (Hugging Face)</a></li>
+                    <li><a href="https://manus.im/" target="_blank" rel="noopener noreferrer">Manus AI</a></li>
+
+                </ul>
+            </div>
+
+            <div class="category" id="image">
+                <div class="category-header">
+                    <h2>🎨 Image Generator AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://appicons.ai" target="_blank" rel="noopener noreferrer">AppIcons AI</a></li>
+                    <li><a href="https://beta.dreamlike.art" target="_blank" rel="noopener noreferrer">Dreamlike Art</a></li>
+                    <li><a href="https://bigjpg.com" target="_blank" rel="noopener noreferrer">Bigjpg Image Upscaler</a></li>
+                    <li><a href="https://www.canva.com/ai-image-generator/" target="_blank" rel="noopener noreferrer">Canva AI Image</a></li>
+                    <li><a href="https://openai.com/dall-e-3" target="_blank" rel="noopener noreferrer">DALL·E 3 (OpenAI)</a></li>
+                    <li><a href="https://cleanup.pictures" target="_blank" rel="noopener noreferrer">Cleanup Pictures</a></li>
+                    <li><a href="https://deepai.org/machine-learning-model/text2img" target="_blank" rel="noopener noreferrer">DeepAI Text2IMG</a></li>
+                    <li><a href="https://designer.microsoft.com" target="_blank" rel="noopener noreferrer">Microsoft Designer</a></li>
+                    <li><a href="https://dreamstudio.ai" target="_blank" rel="noopener noreferrer">DreamStudio (Stable Diffusion)</a></li>
+                    <li><a href="https://genmo.ai" target="_blank" rel="noopener noreferrer">Genmo Image AI</a></li>
+                    <li><a href="https://lexica.art/" target="_blank" rel="noopener noreferrer">Lexica Art</a></li>
+                    <li><a href="https://www.meta.ai/" target="_blank" rel="noopener noreferrer">Meta AI (Image Generator)</a></li>
+                    <li><a href="https://ideogram.ai/" target="_blank" rel="noopener noreferrer">Ideogram AI</a></li>
+
+                </ul>
+            </div>
+
+            <div class="category" id="video">
+                <div class="category-header">
+                    <h2>🎬 Video Generator AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://app.pixverse.ai/" target="_blank" rel="noopener noreferrer">PixVerse</a></li>
+                    <li><a href="https://colossyan.com" target="_blank" rel="noopener noreferrer">Colossyan</a></li>
+                    <li><a href="https://deepmind.google/models/veo/" target="_blank" rel="noopener noreferrer">Google Veo</a></li>
+                    <li><a href="https://designs.ai" target="_blank" rel="noopener noreferrer">Designs.ai</a></li>
+                    <li><a href="https://fliki.ai" target="_blank" rel="noopener noreferrer">Fliki</a></li>
+                    <li><a href="https://www.heygen.com" target="_blank" rel="noopener noreferrer">HeyGen</a></li>
+                    <li><a href="https://invideo.io" target="_blank" rel="noopener noreferrer">InVideo AI</a></li>
+                    <li><a href="https://ltx.studio" target="_blank" rel="noopener noreferrer">LTX Studio</a></li>
+                    <li><a href="https://lumalabs.ai/dream-machine" target="_blank" rel="noopener noreferrer">Dream Machine (Luma Labs)</a></li>
+                    <li><a href="https://openai.com/sora" target="_blank" rel="noopener noreferrer">OpenAI Sora</a></li>
+                    <li><a href="https://pictory.ai" target="_blank" rel="noopener noreferrer">Pictory</a></li>
+                    <li><a href="https://runwayml.com" target="_blank" rel="noopener noreferrer">Runway ML</a></li>
+                    <li><a href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener noreferrer">Adobe Firefly Video</a></li>
+                    <li><a href="https://www.animoto.com" target="_blank" rel="noopener noreferrer">Animoto AI</a></li>
+                    <li><a href="https://www.capcut.com" target="_blank" rel="noopener noreferrer">CapCut AI</a></li>
+
+                    <li><a href="https://www.fllow.ai" target="_blank" rel="noopener noreferrer">Fllow AI</a></li>
+                    <li><a href="https://www.kaiber.ai" target="_blank" rel="noopener noreferrer">Kaiber AI</a></li>
+
+                </ul>
+            </div>
+
+            <div class="category" id="music">
+                <div class="category-header">
+                    <h2>🎵 Music Generator AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://aiva.ai/" target="_blank" rel="noopener noreferrer">AIVA (AI Composer)</a></li>
+                    <li><a href="https://beatoven.ai/" target="_blank" rel="noopener noreferrer">Beatoven.ai (Music Composer)</a></li>
+                    <li><a href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">ElevenLabs (AI Voice & Music)</a></li>
+                    <li><a href="https://endel.io/" target="_blank" rel="noopener noreferrer">Endel (Generative Soundscapes)</a></li>
+                    <li><a href="https://mubert.com/" target="_blank" rel="noopener noreferrer">Mubert (AI Music Streams)</a></li>
+                    <li><a href="https://musichero.ai/" target="_blank" rel="noopener noreferrer">MusicHero.ai (Music & SFX)</a></li>
+                    <li><a href="https://play.ht/" target="_blank" rel="noopener noreferrer">Play.ht (AI Voice & TTS)</a></li>
+                    <li><a href="https://riffusion.com/" target="_blank" rel="noopener noreferrer">Riffusion (AI Music Generation)</a></li>
+                    <li><a href="https://soundraw.io/" target="_blank" rel="noopener noreferrer">Soundraw (AI Music)</a></li>
+                    <li><a href="https://suno.com/" target="_blank" rel="noopener noreferrer">Suno AI (Music Generator)</a></li>
+                    <li><a href="https://typecast.ai" target="_blank" rel="noopener noreferrer">Typecast (AI Voice Generator)</a></li>
+                    <li><a href="https://uberduck.ai" target="_blank" rel="noopener noreferrer">Uberduck AI (Voice Cloning & TTS)</a></li>
+                    <li><a href="https://ttsmp3.com/ai" target="_blank" rel="noopener noreferrer">TTSMP3 AI (AI Text-to-Speech)</a></li>
+                </ul>
+            </div>
+
+            <div class="category" id="productivity">
+                <div class="category-header">
+                    <h2>⚡ Productivity &amp; Design AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://lensto.ai" target="_blank" rel="noopener noreferrer">Lensto AI (AI Photo Tools)</a></li>
+                    <li><a href="https://lookup.art" target="_blank" rel="noopener noreferrer">Lookup.art (AI Art Generator)</a></li>
+                    <li><a href="https://meetgeek.ai/" target="_blank" rel="noopener noreferrer">MeetGeek (AI Meeting Notes)</a></li>
+                    <li><a href="https://otter.ai/" target="_blank" rel="noopener noreferrer">Otter.ai (AI Meeting Transcription)</a></li>
+                    <li><a href="https://tactiq.io/" target="_blank" rel="noopener noreferrer">Tactiq (AI Meeting Summaries)</a></li>
+                    <li><a href="https://uizard.io" target="_blank" rel="noopener noreferrer">Uizard (AI UI/UX Design)</a></li>
+                    <li><a href="https://www.animaker.com" target="_blank" rel="noopener noreferrer">Animaker (AI Animation Tool)</a></li>
+                    <li><a href="https://www.appiconmaker.co" target="_blank" rel="noopener noreferrer">AppIconMaker (AI App Icons)</a></li>
+                    <li><a href="https://www.coolors.co" target="_blank" rel="noopener noreferrer">Coolors (AI Color Palette Generator)</a></li>
+                    <li><a href="https://www.odraw.ai" target="_blank" rel="noopener noreferrer">Odraw.ai (AI Illustration & Drawing)</a></li>
+                    <li><a href="https://www.powtoon.com" target="_blank" rel="noopener noreferrer">Powtoon (AI Video & Animation)</a></li>
+                    <li><a href="https://www.tome.app" target="_blank" rel="noopener noreferrer">Tome (AI Storytelling & Slides)</a></li>
+                    <li><a href="https://www.figma.com" target="_blank" rel="noopener noreferrer">Figma AI (Design & Prototyping)</a></li>
+                    <li><a href="https://www.jasper.ai/" target="_blank" rel="noopener noreferrer">Jasper AI</a></li>
+                </ul>
+            </div>
+
+            <div class="category" id="programming">
+                <div class="category-header">
+                    <h2>💻 Programming &amp; Developer AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://autify.com" target="_blank" rel="noopener noreferrer">Autify (AI Test Creation)</a></li>
+                    <li><a href="https://codiga.io" target="_blank" rel="noopener noreferrer">Codiga (AI Code Review & Metrics)</a></li>
+                    <li><a href="https://codeium.com" target="_blank" rel="noopener noreferrer">Codeium (AI Code Completion)</a></li>
+                    <li><a href="https://cursor.com" target="_blank" rel="noopener noreferrer">Cursor (AI-First Code Editor)</a></li>
+                    <li><a href="https://gitguardian.com" target="_blank" rel="noopener noreferrer">GitGuardian (AI Secret Scanning)</a></li>
+                    <li><a href="https://insomnia.rest" target="_blank" rel="noopener noreferrer">Insomnia AI (API Debugging)</a></li>
+                    <li><a href="https://mutableai.com" target="_blank" rel="noopener noreferrer">MutableAI (AI Refactoring)</a></li>
+                    <li><a href="https://postman.com" target="_blank" rel="noopener noreferrer">Postman AI (API Creation & Suggestions)</a></li>
+                    <li><a href="https://prisma.io" target="_blank" rel="noopener noreferrer">Prisma (AI-Enhanced DB Schema)</a></li>
+                    <li><a href="https://qodo.ai" target="_blank" rel="noopener noreferrer">Qodo (AI Code Review & Quality)</a></li>
+                    <li><a href="https://atoms.dev/" target="_blank" rel="noopener noreferrer">Atoms AI (AI-Powered Development)</a></li>
+
+                </ul>
+            </div>
+
+            <div class="category" id="research">
+                <div class="category-header">
+                    <h2>🔬 Research &amp; Knowledge AI</h2>
+                </div>
+                <ul>
+                    <li><a href="https://chatpaper.com/" target="_blank" rel="noopener noreferrer">ChatPaper (AI Q&A on Research)</a></li>
+                    <li><a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Google Scholar (Research Search)</a></li>
+                    <li><a href="https://www.brave.com/search" target="_blank" rel="noopener noreferrer">Brave Search (Private AI Search)</a></li>
+                    <li><a href="https://www.connectedpapers.com" target="_blank" rel="noopener noreferrer">Connected Papers (Research Map)</a></li>
+                    <li><a href="https://www.diffbot.com" target="_blank" rel="noopener noreferrer">Diffbot (Structured Web Knowledge AI)</a></li>
+                    <li><a href="https://www.elicit.org" target="_blank" rel="noopener noreferrer">Elicit (AI Research Assistant)</a></li>
+                    <li><a href="https://www.endnote.com" target="_blank" rel="noopener noreferrer">EndNote (Research Management)</a></li>
+                    <li><a href="https://www.jstor.org" target="_blank" rel="noopener noreferrer">JSTOR (Academic Archives)</a></li>
+
+                </ul>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>
+                Last updated: <strong>February 22, 2026</strong> &nbsp;|&nbsp;
+                Built 💪 By: <strong>MR. Rattler</strong>
+            </p>
+        </footer>
+
+    </div>
+
+    <div id="suggest-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal-btn">&times;</span>
+            <h2>Submit a New AI Tool</h2>
+            <form id="suggestion-form">
+                <div class="form-group">
+                    <label>Tool Name</label>
+                    <input type="text" id="form-name" placeholder="e.g. ChatGPT" required>
+                </div>
+                <div class="form-group">
+                    <label>Website URL</label>
+                    <input type="url" id="form-url" placeholder="https://..." required>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="form-category" required>
+                        <option value="" disabled selected>Select a Category...</option>
+                        <option value="chat">Chatbots</option>
+                        <option value="image">Image Generators</option>
+                        <option value="video">Video AI</option>
+                        <option value="music">Music Generators</option>
+                        <option value="productivity">Productivity & Design</option>
+                        <option value="programming">Programming Tools</option>
+                        <option value="research">Research & Knowledge</option>
+                    </select>
+                </div>
+                <button type="button" id="submit-suggestion-btn" class="submit-btn">Send Suggestion</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="#top" class="back-to-top" title="Back to Top">↑</a>
+    <div id="toast-container"></div>
+
+    <noscript>
+        <div style="text-align:center; padding:20px; color:#ff4d4d; font-size:1rem;">
+            ⚠️ JavaScript is disabled. Search, tool count, and theme toggle require JavaScript to work.
+        </div>
+    </noscript>
+
+    <script src="scriptn.js"></script>
+</body>
+</html>
